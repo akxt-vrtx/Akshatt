@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskMate | Student Study & Task Planner</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>TaskMate</h1>
+      <p>Organize your college assignments, labs, and daily study goals</p>
+    </header>
+
+    <!-- Task Input Form -->
+    <form id="task-form" class="task-form">
+      <input
+        type="text"
+        id="task-input"
+        placeholder="Enter task (e.g., Complete C++ Lab File)"
+        required
+      />
+      <select id="category-select">
+        <option value="Assignment">Assignment</option>
+        <option value="Exam Prep">Exam Prep</option>
+        <option value="Project">Project</option>
+        <option value="Personal">Personal</option>
+      </select>
+      <input type="date" id="due-date" required />
+      <button type="submit">Add Task</button>
+    </form>
+
+    <!-- Stats & Filter Controls -->
+    <div class="controls">
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="pending">Pending</button>
+        <button class="filter-btn" data-filter="completed">Completed</button>
+      </div>
+      <span id="task-counter">0 tasks remaining</span>
+    </div>
+
+    <!-- Task List -->
+    <ul id="task-list" class="task-list"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
